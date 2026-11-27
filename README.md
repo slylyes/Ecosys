@@ -1,8 +1,19 @@
-# Ecosys By Lyes SID ALI
+# Ecosys
 
+Projet de programmation en C, Licence d'informatique, Sorbonne Université.
 
-## Présentation :
-Le projet Ecosys a pour but de réaliser une simulation d'un ecosysteme composé de proies et de predateurs, en utilisant le langage C.
+Simulation d'un écosystème composé de proies et de prédateurs, avec écriture de l'évolution des populations dans un fichier.
 
-## Lancement de la simulation : 
-Le projet est composé de plusieurs fichier, pour lancer une simulation il suffit de compiler avec la commande "make" et d'executer le binaire avec la commande "./ecosys"
+## Fonctionnalités
+- Représentation des animaux en listes chaînées
+- Déplacement, reproduction et mort des proies et des prédateurs
+- Export de l'évolution des populations (`Evol_pop.txt`), visualisable avec Gnuplot
+
+## Technologies
+C, Make, Gnuplot
+
+## Lancer le projet
+```bash
+make
+./ecosys
+```

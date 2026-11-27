@@ -1,0 +1,4 @@
+*.o
+ecosys
+tests_ecosys2
+.vscode/
